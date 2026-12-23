@@ -1,0 +1,34 @@
+{
+  "name": "developer-tools-13",
+  "displayName": "Developer Tools 13",
+  "version": "1.0.0",
+  "description": "20 read-only developer data tools for AI agents: AITopTools and Asana directory cards, bioRxiv preprints, CISA KEV vulnerabilities, Common Crawl indexes, Crossref papers, FDA recall records, France data.gouv.fr datasets, GitLab projects, iTunes catalog items, JSONPlaceholder users, Kaggle dataset metadata, MLB schedule, standings and teams, podcast RSS episodes, recipes, Shodan InternetDB, Smithery MCP server listings and USAspending federal awards. Hosted remote MCP server on MCPize, Free 50 calls/mo, Pro $9/502 calls, Business $29/1,619 calls.",
+  "homepage": "https://mcpize.com/mcp/developer-tools-13",
+  "repository": "https://github.com/benthepythondev00/developer-tools-13",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "developer tools",
+    "cisa kev",
+    "fda recalls",
+    "common crawl",
+    "crossref",
+    "gitlab projects",
+    "itunes",
+    "kaggle datasets",
+    "mlb stats",
+    "podcasts",
+    "recipes",
+    "shodan internetdb",
+    "smithery",
+    "usaspending",
+    "france open data",
+    "biorxiv",
+    "aitoptools",
+    "asana apps",
+    "jsonplaceholder",
+    "remote mcp"
+  ]
+}
