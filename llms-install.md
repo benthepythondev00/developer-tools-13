@@ -3,7 +3,7 @@
 Developer Tools 13 MCP is a hosted remote MCP server with 20 read-only tools for developer and data research. It returns JSON rows from AITopTools and Asana app directory cards, bioRxiv preprints, CISA Known Exploited Vulnerabilities, Common Crawl indexes, Crossref papers, openFDA recall records, France data.gouv.fr datasets, public GitLab projects, Apple iTunes catalog items, JSONPlaceholder test users, Kaggle dataset metadata, MLB schedule, standings and teams, podcast show and RSS episode data, TheMealDB recipes, Shodan InternetDB, Smithery MCP server listings and USAspending federal awards. It runs on our own Apify Actors, so Cline needs no source account, API key or cookie.
 
 - Server page and API key: https://mcpize.com/mcp/developer-tools-13
-- Repository (created when the submission is filed): https://github.com/benthepythondev00/developer-tools-13
+- Repository: https://github.com/benthepythondev00/developer-tools-13
 - Endpoint: `https://developer-tools-13.mcpize.run/mcp` (Streamable HTTP)
 - Authentication: `Authorization: Bearer YOUR_MCPIZE_API_KEY`
 - Plans on MCPize: Free 50 calls/month, Pro $9/month for 502 calls, Business $29/month for 1,619 calls.
